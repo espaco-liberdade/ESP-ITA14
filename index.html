@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clase 14: Escaparates y Compras - Pasaporte Italiano</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+        }
+        .header-gradient {
+            background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        th {
+            background-color: #008C45;
+            color: white;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+        }
+        tr:nth-child(even) {
+            background-color: #f9fafb;
+        }
+        .ipa {
+            font-family: monospace;
+            color: #3498db;
+            font-weight: bold;
+        }
+        .pronuncia-guia {
+            font-style: italic;
+            color: #666;
+            font-size: 0.85em;
+            display: block;
+        }
+        .audio-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1.2em;
+            color: #3498db;
+            transition: transform 0.2s;
+            padding: 2px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .audio-btn:hover {
+            transform: scale(1.2);
+        }
+        .nota-gramatical, .bloco-cultural {
+            background: #fdfbeA;
+            border-left: 5px solid #008C45;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .nota-dica {
+            background: #fff0f1;
+            border-left: 5px solid #CD212A;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        .gabarito-oculto {
+            background-color: #b21b22;
+            color: #b21b22;
+            border-radius: 4px;
+            padding: 2px 6px;
+            font-weight: bold;
+            transition: all 0.3s;
+            cursor: pointer;
+            user-select: none;
+        }
+        .gabarito-oculto:hover {
+            background-color: #fff0f1;
+            color: #b21b22;
+        }
+        .gabarito-section {
+            background-color: #fff8e1;
+            border: 1px solid #ffecb3;
+            padding: 20px;
+            margin-top: 40px;
+            border-radius: 8px;
+        }
+        .traduccion-pequena {
+            font-size: 0.8em;
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- BOTÓN VOLVER -->
+    <div class="max-w-6xl mx-auto mb-6">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-flex items-center text-[#3498db] font-semibold hover:underline">
+            ← Volver al Menú
+        </a>
+    </div>
+
+    <!-- TÍTULO PRINCIPAL -->
+    <header class="max-w-6xl mx-auto mb-10 text-center">
+        <div class="header-gradient p-1 rounded-lg shadow-lg">
+            <div class="bg-white p-6 rounded-md">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800 uppercase tracking-tight">
+                    📘 Clase 14: Escaparates y Compras 🇮🇹<br>
+                    <span class="text-2xl text-gray-500 font-normal">(Vetrine e Shopping)</span>
+                </h1>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto space-y-12">
+        
+        <!-- 1. INTRODUCCIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6">1. Introducción</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify">
+                <p><em>¡Ciao!</em> Bienvenido/a a la clase 14. Hoy nos sumergiremos en el mundo de la moda y las compras en Italia, un aspecto central de la cultura del país.</p>
+                <p>Aprenderemos el vocabulario para describir ropa, colores y cómo comportarse en una tienda. Gramaticalmente, profundizaremos nuestro conocimiento sobre el verbo <strong>piacere</strong> (gustar) e introduciremos una herramienta poderosa para hacer nuestras frases más fluidas: los <strong>pronombres directos (lo, la, li, le)</strong>. Con ellos, aprenderás a sustituir sustantivos y evitar repeticiones, hablando de forma mucho más natural, exactamente como lo haría un italiano. <em>Allora, sei pronto/a per fare shopping? <span class="traduccion-pequena">(Entonces, ¿estás listo/a para ir de compras?)</span></em></p>
+            </div>
+        </section>
+
+        <!-- 2. VOCABULARIO CLAVE -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">2. Vocabulario clave: Ropa, Colores y Compras</h2>
+            <div class="overflow-x-auto">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                            <th>Italiano + Audio</th>
+                            <th>Traducción / Pronunciación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il negozio <button class="audio-btn" onclick="playAudio('Il negozio')">🔊</button></div></td>
+                            <td>La tienda<br><span class="ipa">/il neˈɡɔt.tsjo/</span><br><span class="pronuncia-guia">(Il ne-GÓ-tsio)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il colore <button class="audio-btn" onclick="playAudio('Il colore')">🔊</button></div></td>
+                            <td>El color<br><span class="ipa">/il koˈlo.re/</span><br><span class="pronuncia-guia">(Il co-LÔ-re)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">I vestiti / L'abbigliamento <button class="audio-btn" onclick="playAudio('I vestiti')">🔊</button></div></td>
+                            <td>La ropa / El vestuario<br><span class="ipa">/i veˈsti.ti/</span><br><span class="pronuncia-guia">(I ves-TÍ-ti)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Rosso/a <button class="audio-btn" onclick="playAudio('Rosso')">🔊</button></div></td>
+                            <td>Rojo/a<br><span class="ipa">/ˈros.so/</span><br><span class="pronuncia-guia">(RÓS-so)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La camicia <button class="audio-btn" onclick="playAudio('La camicia')">🔊</button></div></td>
+                            <td>La camisa<br><span class="ipa">/la kaˈmi.tʃa/</span><br><span class="pronuncia-guia">(La ca-MÍ-tcha)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Nero/a <button class="audio-btn" onclick="playAudio('Nero')">🔊</button></div></td>
+                            <td>Negro/a<br><span class="ipa">/ˈne.ro/</span><br><span class="pronuncia-guia">(NÊ-ro)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La maglietta <button class="audio-btn" onclick="playAudio('La maglietta')">🔊</button></div></td>
+                            <td>La camiseta<br><span class="ipa">/la maʎˈʎet.ta/</span><br><span class="pronuncia-guia">(La ma-LHÉT-ta)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Bianco/a <button class="audio-btn" onclick="playAudio('Bianco')">🔊</button></div></td>
+                            <td>Blanco/a<br><span class="ipa">/ˈbjaŋ.ko/</span><br><span class="pronuncia-guia">(BIÁN-co)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">I pantaloni <button class="audio-btn" onclick="playAudio('I pantaloni')">🔊</button></div></td>
+                            <td>Los pantalones<br><span class="ipa">/i pan.taˈlo.ni/</span><br><span class="pronuncia-guia">(I pan-ta-LÔ-ni)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Blu <button class="audio-btn" onclick="playAudio('Blu')">🔊</button></div></td>
+                            <td>Azul (invariable)<br><span class="ipa">/blu/</span><br><span class="pronuncia-guia">(blu)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La gonna <button class="audio-btn" onclick="playAudio('La gonna')">🔊</button></div></td>
+                            <td>La falda<br><span class="ipa">/la ˈɡɔn.na/</span><br><span class="pronuncia-guia">(La GÓN-na)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Verde <button class="audio-btn" onclick="playAudio('Verde')">🔊</button></div></td>
+                            <td>Verde<br><span class="ipa">/ˈver.de/</span><br><span class="pronuncia-guia">(VÉR-de)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il vestito <button class="audio-btn" onclick="playAudio('Il vestito')">🔊</button></div></td>
+                            <td>El vestido<br><span class="ipa">/il veˈsti.to/</span><br><span class="pronuncia-guia">(Il ves-TÍ-to)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Giallo/a <button class="audio-btn" onclick="playAudio('Giallo')">🔊</button></div></td>
+                            <td>Amarillo/a<br><span class="ipa">/ˈdʒal.lo/</span><br><span class="pronuncia-guia">(DJÁL-lo)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Le scarpe <button class="audio-btn" onclick="playAudio('Le scarpe')">🔊</button></div></td>
+                            <td>Los zapatos<br><span class="ipa">/le ˈskar.pe/</span><br><span class="pronuncia-guia">(Le SCÁR-pe)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Grigio/a <button class="audio-btn" onclick="playAudio('Grigio')">🔊</button></div></td>
+                            <td>Gris<br><span class="ipa">/ˈɡri.dʒo/</span><br><span class="pronuncia-guia">(GRÍ-djo)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">Il maglione <button class="audio-btn" onclick="playAudio('Il maglione')">🔊</button></div></td>
+                            <td>El suéter / jersey<br><span class="ipa">/il maʎˈʎo.ne/</span><br><span class="pronuncia-guia">(Il ma-LHÔ-ne)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">La taglia <button class="audio-btn" onclick="playAudio('La taglia')">🔊</button></div></td>
+                            <td>La talla<br><span class="ipa">/la ˈtaʎ.ʎa/</span><br><span class="pronuncia-guia">(La TÁ-lha)</span></td>
+                        </tr>
+                        <tr>
+                            <td><div class="flex items-center justify-between font-bold">La giacca <button class="audio-btn" onclick="playAudio('La giacca')">🔊</button></div></td>
+                            <td>La chaqueta / saco<br><span class="ipa">/la ˈdʒak.ka/</span><br><span class="pronuncia-guia">(La DJÁK-ka)</span></td>
+                            <td><div class="flex items-center justify-between font-bold">Il prezzo <button class="audio-btn" onclick="playAudio('Il prezzo')">🔊</button></div></td>
+                            <td>El precio<br><span class="ipa">/il ˈprɛt.tso/</span><br><span class="pronuncia-guia">(Il PRÉT-tso)</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 3. GRAMÁTICA ESENCIAL -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">3. Gramática Esencial</h2>
+            
+            <div class="nota-gramatical">
+                <h4 class="font-bold text-lg mb-4 text-[#005a2c]">💡 El Verbo PIACERE (Repaso y Profundización)</h4>
+                <p class="mb-4">Como vimos en la Clase 4, el verbo <em>piacere</em> funciona de manera diferente: la cosa que gusta es el sujeto. Usamos <strong>mi piace</strong> para cosas en singular y <strong>mi piacciono</strong> para cosas en plural.</p>
+                <ul class="list-disc list-inside mb-4 space-y-2">
+                    <li><em>Mi <strong>piace</strong> questa camicia.</em> <button class="audio-btn" onclick="playAudio('Mi piace questa camicia.')">🔊</button> <span class="traduccion-pequena">(Me gusta esta camisa.)</span></li>
+                    <li><em>Mi <strong>piacciono</strong> queste scarpe.</em> <button class="audio-btn" onclick="playAudio('Mi piacciono queste scarpe.')">🔊</button> <span class="traduccion-pequena">(Me gustan estos zapatos.)</span></li>
+                </ul>
+            </div>
+
+            <div class="nota-gramatical mt-8">
+                <h4 class="font-bold text-lg mb-4 text-[#b21b22]">💡 Los Pronombres Directos (I Pronomi Diretti)</h4>
+                <p class="mb-4">Los pronombres directos sustituyen al objeto directo de una frase para evitar repeticiones. El objeto directo responde a la pregunta "¿quién?" o "¿qué?".</p>
+                
+                <h5 class="font-bold mb-2">Formas y Posición</h5>
+                <p class="mb-4 text-sm">Los pronombres directos generalmente van <strong>antes</strong> del verbo conjugado.</p>
+                <div class="overflow-x-auto mb-6">
+                    <table class="text-sm">
+                        <thead><tr><th>Pronombre</th><th>Sustituye</th><th>Ejemplo + Audio</th></tr></thead>
+                        <tbody>
+                            <tr><td><strong>lo</strong></td><td>Sustantivo masc. singular</td><td>- Compri <strong>il maglione</strong>? <br>- Sì, <strong>lo</strong> compro. <button class="audio-btn" onclick="playAudio('Sì, lo compro.')">🔊</button></td></tr>
+                            <tr><td><strong>la</strong></td><td>Sustantivo fem. singular</td><td>- Vedi <strong>la gonna</strong>? <br>- Sì, <strong>la</strong> vedo. <button class="audio-btn" onclick="playAudio('Sì, la vedo.')">🔊</button></td></tr>
+                            <tr><td><strong>li</strong></td><td>Sustantivo masc. plural</td><td>- Prendi <strong>i pantaloni</strong>? <br>- No, non <strong>li</strong> prendo. <button class="audio-btn" onclick="playAudio('No, non li prendo.')">🔊</button></td></tr>
+                            <tr><td><strong>le</strong></td><td>Sustantivo fem. plural</td><td>- Hai comprato <strong>le scarpe</strong>? <br>- Sì, <strong>le</strong> ho comprate. <button class="audio-btn" onclick="playAudio('Sì, le ho comprate.')">🔊</button></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="text-sm italic mb-6"><strong>Elisión (L'):</strong> Antes de un verbo que empieza por vocal o 'h', los pronombres <strong>lo</strong> y <strong>la</strong> se transforman en <strong>l'</strong>. <br>Ej: <em>- Dove metti <strong>l'</strong>ombrello? - <strong>L'</strong>ho messo qui.</em> <button class="audio-btn" onclick="playAudio('Lho messo qui.')">🔊</button></p>
+
+                <h5 class="font-bold mb-2">Pronombres Directos con el Passato Prossimo</h5>
+                <p class="mb-4 text-sm font-bold text-[#CD212A]">¡Esta es la regla más importante! Cuando usamos un pronombre directo con el <em>Passato Prossimo</em> (con auxiliar <strong>avere</strong>), el <strong>participio pasado DEBE concordar con el pronombre</strong> en género y número.</p>
+                <div class="overflow-x-auto">
+                    <table class="text-sm">
+                        <thead><tr><th>Pregunta</th><th>Respuesta + Audio</th><th>Explicación</th></tr></thead>
+                        <tbody>
+                            <tr><td>- Hai comprato <strong>il vestito</strong>?</td><td>- Sì, l'ho comprat<strong>o</strong>. <button class="audio-btn" onclick="playAudio('Sì, lho comprato.')">🔊</button></td><td>`l'` sustituye `il vestito` (masc. sing.), participio en <strong>-o</strong>.</td></tr>
+                            <tr><td>- Hai comprato <strong>la camicia</strong>?</td><td>- Sì, l'ho comprat<strong>a</strong>. <button class="audio-btn" onclick="playAudio('Sì, lho comprata.')">🔊</button></td><td>`l'` sustituye `la camicia` (fem. sing.), participio en <strong>-a</strong>.</td></tr>
+                            <tr><td>- Hai comprato <strong>i pantaloni</strong>?</td><td>- Sì, li ho comprat<strong>i</strong>. <button class="audio-btn" onclick="playAudio('Sì, li ho comprati.')">🔊</button></td><td>`li` sustituye `i pantaloni` (masc. plur.), participio en <strong>-i</strong>.</td></tr>
+                            <tr><td>- Hai comprato <strong>le scarpe</strong>?</td><td>- Sì, le ho comprat<strong>e</strong>. <button class="audio-btn" onclick="playAudio('Sì, le ho comprate.')">🔊</button></td><td>`le` sustituye `le scarpe` (fem. plur.), participio en <strong>-e</strong>.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. FRASES ESENCIALES (3 COLUMNAS - 50 FRASES) -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">4. Frases Esenciales para el Día a Día</h2>
+            <div class="overflow-x-auto">
+                <table class="text-sm">
+                    <thead>
+                        <tr>
+                            <th>ITALIANO + ÁUDIO</th>
+                            <th>TRANSCRIÇÃO IPA + SIMPLIFICADA</th>
+                            <th>TRADUCCIÓN</th>
+                        </tr>
+                    </thead>
+                    <tbody id="phrases-container">
+                        <script>
+                            const aula14Phrases = [
+                                ["Mi piace molto questo vestito!", "/mi ˈpja.tʃe ˈmol.to ˈkwe.sto veˈsti.to/", "(Mi PIÁ-tche MÓL-to QUÊS-to ves-TÍ-to!)", "¡Me gusta mucho este vestido!"],
+                                ["Lo compro subito.", "/lo ˈkom.pro ˈsu.bi.to/", "(Lo CÔM-pro SÚ-bi-to)", "Lo compro inmediatamente."],
+                                ["Ti piacciono questi pantaloni neri?", "/ti ˈpjat.tʃo.no ˈkwe.sti pan.taˈlo.ni ˈne.ri/", "(Ti PIÁ-tcho-no QUÊS-ti pan-ta-LÔ-ni NÊ-ri?)", "¿Te gustan estos pantalones negros?"],
+                                ["No, non mi piacciono. Non li prendo.", "/ˈnɔ non mi ˈpjat.tʃo.no non li ˈprɛn.do/", "(Nó, non mi PIÁ-tcho-no. Non li PRÊN-do)", "No, no me gustan. No los llevo."],
+                                ["Hai visto la gonna in vetrina?", "/ˈai ˈvi.sto la ˈɡɔn.na in veˈtri.na/", "(Ái VÍS-to la GÓN-na in ve-TRÍ-na?)", "¿Has visto la falda en el escaparate?"],
+                                ["Sì, l'ho vista. È molto bella.", "/ˈsi lɔ ˈvi.sta ɛ ˈmol.to ˈbɛl.la/", "(Sì, ló VÍS-ta. É MÓL-to BÉL-la)", "Sí, la he visto. Es muy bonita."],
+                                ["Quanto costa questa camicia bianca?", "/ˈkwan.to ˈkɔ.sta ˈkwe.sta kaˈmi.tʃa ˈbjaŋ.ka/", "(QUÁN-to CÓS-ta QUÊS-ta ca-MÍ-tcha BIÁN-ca?)", "¿Cuánto cuesta esta camisa blanca?"],
+                                ["Le piace questo maglione verde?", "/le ˈpja.tʃe ˈkwe.sto maʎˈʎo.ne ˈver.de/", "(Le PIÁ-tche QUÊS-to ma-LHÔ-ne VÉR-de?)", "¿Le gusta este suéter verde?"],
+                                ["Sì, mi piace molto. Lo provo.", "/ˈsi mi ˈpja.tʃe ˈmol.to lo ˈprɔ.vo/", "(Sì, mi PIÁ-tche MÓL-to. Lo PRÓ-vo)", "Sí, me gusta mucho. Me lo pruebo."],
+                                ["Dove sono i camerini?", "/ˈdo.ve ˈso.no i ka.meˈri.ni/", "(DÔ-ve SÔ-no i ca-me-RÍ-ni?)", "¿Dónde están los probadores?"],
+                                ["Ci piacciono le scarpe rosse.", "/tʃi ˈpjat.tʃo.no le ˈskar.pe ˈros.se/", "(Tchi PIÁ-tcho-no le SCÁR-pe RÓS-se)", "Nos gustan los zapatos rojos."],
+                                ["Le compriamo.", "/le komˈprja.mo/", "(Le com-PRIÁ-mo)", "Los compramos."],
+                                ["Avete comprato i regali?", "/aˈve.te komˈpra.to i reˈɡa.li/", "(A-VÊ-te com-PRÁ-to i re-GÁ-li?)", "¿Habéis comprado los regalos?"],
+                                ["Sì, li abbiamo comprati ieri.", "/ˈsi li abˈbja.mo komˈpra.ti ˈjɛ.ri/", "(Sì, li ab-BIÁ-mo com-PRÁ-ti IÉ-ri)", "Sí, los compramos ayer."],
+                                ["Non gli piace la tua maglietta gialla.", "/non ʎi ˈpja.tʃe la ˈtu.a maʎˈʎet.ta ˈdʒal.la/", "(Non lhi PIÁ-tche la TÚ-a ma-LHÉT-ta DJÁL-la)", "No le gusta tu camiseta amarilla."],
+                                ["A che taglia Le serve la giacca?", "/a ke ˈtaʎ.ʎa le ˈsɛr.ve la ˈdʒak.ka/", "(A ke TÁ-lha Le SÉR-ve la DJÁK-ka?)", "¿Qué talla necesita para la chaqueta?"],
+                                ["Mi serve una M. Posso provarla?", "/mi ˈsɛr.ve ˈu.na ˈɛm.me ˈpɔs.so proˈvar.la/", "(Mi SÉR-ve Ú-na ÉM-me. PÓS-so pro-VÁR-la?)", "Necesito una M. ¿Puedo probármela?"],
+                                ["Vi piacciono questi colori?", "/vi ˈpjat.tʃo.no ˈkwe.sti koˈlo.ri/", "(Vi PIÁ-tcho-no QUÊS-ti co-LÔ-ri?)", "¿Os gustan estos colores?"],
+                                ["Sì, ci piacciono molto.", "/ˈsi tʃi ˈpjat.tʃo.no ˈmol.to/", "(Sì, tchi PIÁ-tcho-no MÓL-to)", "Sí, nos gustan mucho."],
+                                ["Hai trovato i jeans che cercavi?", "/ˈai troˈva.to i dʒins ke tʃerˈka.vi/", "(Ái tro-VÁ-to i jeans ke tcher-CÁ-vi?)", "¿Encontraste los vaqueros que buscabas?"],
+                                ["No, non li ho trovati.", "/ˈnɔ non li ɔ troˈva.ti/", "(Nó, non li ó tro-VÁ-ti)", "No, no los he encontrado."],
+                                ["A loro non piace fare shopping.", "/a ˈlo.ro non ˈpja.tʃe ˈfa.re ˈʃɔp.piŋ/", "(A LÔ-ro non PIÁ-tche FÁ-re SHÓP-ping)", "A ellos no les gusta ir de compras."],
+                                ["Preferiscono fare una passeggiata.", "/pre.feˈri.sko.no ˈfa.re ˈu.na pas.sedˈdʒa.ta/", "(Pre-fe-RÍS-co-no FÁ-re Ú-na pas-se-DJÁ-ta)", "Prefieren dar un paseo."],
+                                ["Questa maglietta è in saldo?", "/ˈkwe.sta maʎˈʎet.ta ɛ in ˈsal.do/", "(QUÊS-ta ma-LHÉT-ta é in SÁL-do?)", "¿Esta camiseta está en rebajas?"],
+                                ["Sì, la può prendere con il 30% di sconto.", "/ˈsi la pwɔ ˈprɛn.de.re kon il ˈtren.ta perˈtʃɛn.to di ˈskon.to/", "(Sì, la puó PRÊN-de-re con il TRÊN-ta per-TCHÊN-to di SCÔN-to)", "Sí, puede llevársela con el 30% de descuento."],
+                                ["La commessa è molto gentile.", "/la komˈmes.sa ɛ ˈmol.to dʒenˈti.le/", "(La com-MÉS-sa é MÓL-to djen-TÍ-le)", "La dependienta es muy amable."],
+                                ["Mi ha aiutato molto.", "/mi a a.juˈta.to ˈmol.to/", "(Mi á a-iu-TÁ-to MÓL-to)", "Me ha ayudado mucho."],
+                                ["Hai visto i miei occhiali da sole? Li ho persi.", "/ˈai ˈvi.sto i ˈmjɛ.i okˈkja.li da ˈso.le li ɔ ˈpɛr.si/", "(Ái VÍS-to i miêi ok-KIÁ-li da SÔ-le? Li ó PÉR-si)", "¿Has visto mis gafas de sol? Las he perdido."],
+                                ["Forse li hai lasciati in macchina.", "/ˈfor.se li ˈai laʃˈʃa.ti in ˈmak.ki.na/", "(FÓR-se li ái la-SHÁ-ti in MÁK-ki-na)", "Quizás las dejaste en el coche."],
+                                ["A mia sorella piacciono i vestiti eleganti.", "/a ˈmi.a soˈɾɛl.la ˈpjat.tʃo.no i veˈsti.ti e.leˈɡan.ti/", "(A MÍ-a so-RÉL-la PIÁ-tcho-no i ves-TÍ-ti e-le-GÁN-ti)", "A mi hermana le gusta la ropa elegante."],
+                                ["Cerco una giacca grigia.", "/ˈtʃer.ko ˈu.na ˈdʒak.ka ˈɡri.dʒa/", "(TCHÉR-co Ú-na DJÁK-ka GRÍ-dja)", "Busco una chaqueta gris."],
+                                ["L'ha trovata?", "/la troˈva.ta/", "(Lá tro-VÁ-ta?)", "¿La ha encontrado?"],
+                                ["Che bel colore!", "/ke bɛl koˈlo.re/", "(Ke bél co-LÔ-re!)", "¡Qué color tan bonito!"],
+                                ["Non mi piace il rosa.", "/non mi ˈpja.tʃe il ˈrɔ.za/", "(Non mi PIÁ-tche il RÓ-za)", "No me gusta el rosa."],
+                                ["Hai visto le mie scarpe nuove? Le ho messe qui.", "/ˈai ˈvi.sto le ˈmi.e ˈskar.pe ˈnwɔ.ve le ɔ ˈmes.se kwi/", "(Ái VÍS-to le MÍ-e SCÁR-pe NUÔ-ve? Le ó MÉS-se cuí)", "¿Has visto mis zapatos nuevos? Los puse aquí."],
+                                ["Questo negozio ha dei prezzi molto buoni.", "/ˈkwe.sto neˈɡɔt.tsjo a dei ˈprɛt.tsi ˈmol.to ˈbwɔ.ni/", "(QUÊS-to ne-GÓ-tsio á déi PRÉT-tsi MÓL-to BUÔ-ni)", "Esta tienda tiene precios muy buenos."],
+                                ["Ti sta molto bene questa camicia.", "/ti sta ˈmol.to ˈbɛ.ne ˈkwe.sta kaˈmi.tʃa/", "(Ti stá MÓL-to BÉ-ne QUÊS-ta ca-MÍ-tcha)", "Esa camisa te queda muy bien."],
+                                ["Grazie, penso che la prenderò.", "/ˈɡrat.tsje ˈpɛn.so ke la pren.deˈrɔ/", "(GRÁ-tsie, PÊN-so ke la pren-de-RÓ)", "Gracias, creo que me la llevaré."],
+                                ["A Paolo non piacciono i vestiti formali.", "/a ˈpa.o.lo non ˈpjat.tʃo.no i veˈsti.ti forˈma.li/", "(A PÁ-o-lo non PIÁ-tcho-no i ves-TÍ-ti for-MÁ-li)", "A Paolo no le gusta la ropa formal."],
+                                ["Preferisce le magliette e i jeans.", "/pre.feˈri.ʃe le maʎˈʎet.te e i dʒins/", "(Pre-fe-RÍ-she le ma-LHÉT-te e i jeans)", "Prefiere las camisetas y los vaqueros."]
+                            ];
+
+                            const phraseTbody = document.getElementById('phrases-container');
+                            aula14Phrases.forEach((p, i) => {
+                                const row = document.createElement('tr');
+                                row.innerHTML = `
+                                    <td class="font-medium">
+                                        <div class="flex items-center gap-2">
+                                            <span>${i+1}. ${p[0]}</span>
+                                            <button class="audio-btn" onclick="playAudio('${p[0]}')">🔊</button>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <span class="ipa">${p[1]}</span>
+                                        <span class="pronuncia-guia">${p[2]}</span>
+                                    </td>
+                                    <td class="text-gray-600 text-sm">${p[3]}</td>
+                                `;
+                                phraseTbody.appendChild(row);
+                            });
+                        </script>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 5. TEXTO PARA ANÁLISIS -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 text-center md:text-left">5. Texto para Análisis: L'Importanza del "Made in Italy"</h2>
+            <div class="space-y-4 text-gray-700 leading-relaxed text-justify text-sm">
+                <p><strong>Lectura en Italiano:</strong></p>
+                <p class="bg-gray-50 p-4 rounded-lg italic border-l-4 border-[#008C45]">
+                    Quando si parla di shopping in Italia, è impossibile non menzionare l'importanza del marchio "Made in Italy". Questa etichetta non è solo un'indicazione di origine geografica, ma è un vero e proprio simbolo di qualità, creatività e stile riconosciuto in tutto il mondo. Dietro a queste tre parole ci sono secoli di tradizione artigianale, una grande attenzione ai dettagli e l'uso di materiali di alta qualità. I settori più famosi del Made in Italy sono la moda (i vestiti, le scarpe, le borse), il design (i mobili, le lampade) e, ovviamente, l'alimentare. Per molti italiani, comprare un prodotto Made in Italy significa supportare l'economia locale e portare a casa un pezzo di cultura e di storia. Anche se oggi ci sono molti negozi di catene internazionali, passeggiare per le vie delle città italiane significa ancora scoprire piccole botteghe artigiane dove si possono trovare prodotti unici che non si trovano da nessun'altra parte.
+                </p>
+                <div class="mt-6">
+                    <p class="font-bold">Pregunta: ¿Qué representa la etiqueta "Made in Italy", además del origen geográfico?</p>
+                    <ol class="list-[upper-alpha] list-inside mt-2 space-y-1">
+                        <li>Que el producto es el más barato del mercado.</li>
+                        <li>Un símbolo de calidad, creatividad y estilo basado en la tradición artesanal.</li>
+                        <li>Que el producto se vende exclusivamente en grandes supermercados.</li>
+                    </ol>
+                    <p class="mt-4"><strong>Respuesta:</strong> <span class="gabarito-oculto">Respuesta correcta: B</span></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. EJERCICIOS DE FIJACIÓN -->
+        <section class="bg-[#f4f9ff] p-6 md:p-8 rounded-xl border border-[#d1e3ff]">
+            <h2 class="text-2xl font-bold text-[#005a2c] mb-6 flex items-center uppercase">📝 6. Ejercicios de Fijación</h2>
+            <ol class="space-y-6">
+                <li>1. Completa la frase: "Ti _________ le mie scarpe nuove?" (piace/piacciono) -> <span class="gabarito-oculto">piacciono</span></li>
+                <li>2. Sustituye el objeto por el pronombre directo: "Mangio <strong>la mela</strong>." -> "_________ mangio." -> <span class="gabarito-oculto">La</span></li>
+                <li>3. Completa la frase: "A noi non _________ questo colore." (piace/piacciono) -> <span class="gabarito-oculto">piace</span></li>
+                <li>4. Pasa la frase al Passato Prossimo usando el pronombre: "Vedo <strong>i tuoi amici</strong>." -> "_________ visti ieri." -> <span class="gabarito-oculto">Li ho</span></li>
+                <li>5. Sustituye el objeto por el pronombre directo: "Hai chiuso <strong>la porta</strong>?" -> "Sì, _________ chiusa." -> <span class="gabarito-oculto">l'ho</span></li>
+                <li>6. Completa la frase: "A voi _________ i film di fantascienza?" (piace/piacciono) -> <span class="gabarito-oculto">piacciono</span></li>
+                <li>7. Traduce al italiano: "¿Compró el pan? Sí, lo compró." -> <span class="gabarito-oculto">Ha comprato il pane? Sì, l'ha comprato.</span></li>
+                <li>8. Sustituye el objeto por el pronombre directo: "Prendiamo <strong>il caffè</strong>." -> "_________ prendiamo al bar." -> <span class="gabarito-oculto">Lo</span></li>
+                <li>9. Traduce al italiano: "Me gustan estas gafas." -> <span class="gabarito-oculto">Mi piacciono questi occhiali.</span></li>
+                <li>10. Pasa la frase al Passato Prossimo usando el pronombre: "Ho letto <strong>le tue lettere</strong>." -> "_________ lette tutte." -> <span class="gabarito-oculto">Le ho</span></li>
+            </ol>
+        </section>
+
+        <!-- 7. SISTEMA DE AUDIO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">7. Sistema de Audio y Práctica</h2>
+            <p class="text-gray-700">Utiliza los botones de audio 🔊 en cada sección para escuchar la pronunciación nativa. Recuerda que la repetición activa es fundamental. <em>¡Ascolta e ripeti! <span class="traduccion-pequena">(¡Escucha y repite!)</span></em></p>
+        </section>
+
+        <!-- 8. PRONUNCIACIÓN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">8. Pronunciación: El Sonido de `CI` y `CE`</h2>
+            <div class="nota-dica">
+                <p>Ya sabemos que `C` ante `i` y `e` tiene un sonido suave de "ch" (como en <strong>ciao</strong>). Pero, ¿qué pasa cuando otra vocal aparece después de la `i`? La regla es simple: la `i` se vuelve casi muda y sirve solo para mantener el sonido de "ch".</p>
+                <ul class="space-y-3 mt-4 text-sm">
+                    <li><strong>CIA</strong> (sonido de "cha"): cami<strong>cia</strong> (ca-MÍ-tcha), aran<strong>cia</strong> (a-RÁN-tcha).</li>
+                    <li><strong>CIO</strong> (sonido de "cho"): cioccolato (choc-co-LÁ-to), bac<strong>io</strong> (BÁ-tcho - beso).</li>
+                    <li><strong>CIU</strong> (sonido de "chu"): acciuga (at-TCHÚ-ga - anchoa).</li>
+                </ul>
+                <p class="mt-4 text-sm font-semibold">La misma lógica se aplica a `GI` + vocal (sonido de "dja/djo/dju"):</p>
+                <ul class="space-y-3 mt-2 text-sm">
+                    <li><strong>GIA</strong> (sonido de "dja"): ma<strong>gia</strong> (ma-DJÍ-a), va<strong>gia</strong> (va-LÍ-dja).</li>
+                    <li><strong>GIO</strong> (sonido de "djo"): <strong>gio</strong>rno (DJÓR-no), forma<strong>ggio</strong> (for-MÁ-djo).</li>
+                    <li><strong>GIU</strong> (sonido de "dju"): <strong>giu</strong>sto (DJÚS-to - correcto).</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 9. EXPRESIONES CULTURALES -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">9. Expresiones Culturales: "Guardare le vetrine"</h2>
+            <div class="bloco-cultural text-justify text-sm">
+                <p>Una actividad de ocio muy común en Italia es simplemente "guardare le vetrine" (mirar los escaparates). No se trata necesariamente de comprar, sino de pasear por las calles comerciales de la ciudad, admirar las nuevas colecciones, ver las tendencias de la moda y, por supuesto, socializar. Es parte integral de la "passeggiata". Las tiendas italianas, desde las grandes marcas hasta las pequeñas boutiques, dan una enorme importancia a la presentación de sus escaparates, que son a menudo verdaderas obras de arte. Esta actividad refleja el profundo aprecio italiano por la estética, el diseño y la belleza en el día a día.</p>
+            </div>
+        </section>
+
+        <!-- 10. RESUMEN -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase">10. Resumen de la Clase 📑</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 text-sm">
+                <li>El vocabulario de <strong>ropa y colores</strong> es esencial para ir de compras.</li>
+                <li>El verbo <strong>piacere</strong> usa la forma <em>piace</em> para el singular y <em>piacciono</em> para el plural, concordando con lo que gusta.</li>
+                <li>Los <strong>pronombres directos</strong> (<em>lo, la, li, le</em>) sustituyen al objeto directo y van antes del verbo.</li>
+                <li>En el <strong>Passato Prossimo</strong>, el participio pasado concuerda con el pronombre directo usado (<em>Ho visto la gonna -> L'ho vist<strong>a</strong></em>).</li>
+            </ul>
+        </section>
+
+        <!-- 11. DESAFÍO -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-sm border border-gray-100 text-center">
+            <h2 class="text-2xl font-bold text-[#005a2c] border-b-2 border-[#CD212A] pb-2 mb-6 uppercase tracking-wider">11. Desafío de la Clase 🚀</h2>
+            <p class="text-gray-700 mb-6 leading-relaxed max-w-3xl mx-auto">
+                Imagina que estás en una tienda y quieres comprar un suéter. Escribe un mini-diálogo de 4 líneas entre tú y el vendedor. Usa el verbo `piacere`, un pronombre directo y el vocabulario de ropa y colores. Ejemplo: <em>Cliente: "Mi piace quel maglione blu." Venditore: "Ottima scelta! Vuole provarlo?" Cliente: "Sì, grazie, lo provo."</em>.
+            </p>
+            <div class="text-[#CD212A] font-bold text-3xl mb-2">¡Buono shopping!</div>
+        </section>
+
+        <!-- GABARITO FINAL -->
+        <section class="bg-gray-800 text-white p-8 rounded-xl shadow-lg border-t-4 border-[#3498db]">
+            <h2 class="text-xl font-bold text-[#3498db] mb-4 uppercase tracking-widest text-center md:text-left">Solucionario / Gabarito</h2>
+            <div class="gabarito-section text-gray-800 p-4 rounded-md">
+                <h4 class="font-bold mb-2">Sección 5: Texto para Análisis</h4>
+                <p class="mb-4">Respuesta correcta: <strong>B</strong> (Un símbolo de calidad, creatividad y estilo basado en la tradición artesanal.)</p>
+                <h4 class="font-bold mb-2">Sección 6: Ejercicios de Fijación</h4>
+                <ol class="list-decimal list-inside space-y-1">
+                    <li>piacciono</li>
+                    <li>La</li>
+                    <li>piace</li>
+                    <li>Li ho</li>
+                    <li>Sì, l'ho chiusa.</li>
+                    <li>piacciono</li>
+                    <li>Ha comprato il pane? Sì, l'ha comprato.</li>
+                    <li>Lo</li>
+                    <li>Mi piacciono questi occhiali.</li>
+                    <li>Le ho</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="max-w-6xl mx-auto mt-12 mb-10 text-center text-sm text-gray-500">
+        <a href="https://espaco-liberdade.github.io/ESP-ITA" class="inline-block bg-[#3498db] text-white px-10 py-4 rounded-full font-bold shadow-lg hover:bg-[#2980b9] transition-all transform hover:-translate-y-1 mb-4">
+            Volver al Menú Principal
+        </a>
+        <p>© 2024 Pasaporte Italiano - Clase 14</p>
+    </footer>
+
+    <!-- SCRIPT DE AUDIO -->
+    <script>
+        let voices = [];
+        function loadVoices() {
+            voices = speechSynthesis.getVoices();
+        }
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        loadVoices();
+
+        function playAudio(text) {
+            speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'it-IT';
+            utterance.rate = 0.85;
+
+            const voice =
+                voices.find(v => v.lang === 'it-IT' && !v.localService && /Google|Premium|Enhanced|Siri/i.test(v.name)) ||
+                voices.find(v => v.lang === 'it-IT') ||
+                voices.find(v => v.lang.startsWith('it'));
+
+            if (voice) utterance.voice = voice;
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
